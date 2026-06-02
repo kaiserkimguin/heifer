@@ -1,2 +1,5 @@
 # node library
 node_modules/
+
+# vite builds
+dist/ 

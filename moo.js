@@ -1,7 +1,1 @@
-function moo(name) {
- return ("moo, " + name + "!");
-}
-
-module.exports = {
-  moo,
-};
+export const moo = (name) => "moo, " + name + "!";
